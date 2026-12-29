@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: vitoria-basilio-agendamento
+    env: static
+    buildCommand: ""
+    staticPublishPath: .
